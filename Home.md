@@ -14,7 +14,6 @@ store =
     session: {},
     events: {
         eventId: {
-
             eventData: {
                 id,
                 groupId,
