@@ -6,6 +6,8 @@ Database Schema:
 
 
 Redux State Shape:
+
+
 store = {
     session: {},
     events: {
