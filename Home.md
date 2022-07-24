@@ -11,7 +11,10 @@ Redux State Shape:
 store = 
 
 {
-    session: {},
+    session: {
+           user: {},
+           groups: {},
+          },
 
     events: {
 
