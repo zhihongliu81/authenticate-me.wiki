@@ -1,3 +1,12 @@
+# Group CRUD
+## Get all Groups
+## Get all Groups joined or organized by the Current User
+## Get details of a Group from an id
+## Create a Group
+## Edit a Group
+## Delete a Group
+
+
 # Event CRUD
 ## Get all Events
 ## Get all Events of a Group specified by its id
@@ -6,8 +15,4 @@
 ## Edit an Event specified by its id
 ## Delete an Event specified by its id
 
-# Attendees CRUD
-## Get all Attendees of an Event specified by its id
-## Request to Attend an Event based on the Event's id
-## Change the status of an attendance for an event specified by id
-## Delete attendance to an event specified by id
+
