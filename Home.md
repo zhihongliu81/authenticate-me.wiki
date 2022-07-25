@@ -51,7 +51,7 @@ store =
             images: [],
         optionalOrderedList: []
         },
-    Attendees: {
+    attendees: {
          eventId: {
            attendeeId: {
             id,
