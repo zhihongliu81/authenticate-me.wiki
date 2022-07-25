@@ -7,7 +7,6 @@ Database Schema:
 
 Redux State Shape:
 
-
 store = 
 
 {
@@ -53,14 +52,16 @@ store =
         optionalOrderedList: []
         },
     Attendees: {
-        attendeeId: {
+         eventId: {
+           attendeeId: {
             id,
             firstName,
             lastName,
             Attendance: {
                 status
             }
-        },
+        }
+    } ,
         optionalOrderedList: []
         },
     groups: {
