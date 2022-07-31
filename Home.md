@@ -48,22 +48,9 @@ store =
                 lat,
                 lng
             },
-            images: [],
+            images: [], 
+        },   
        
-        },
-    attendees: {
-         eventId: {
-           attendeeId: {
-            id,
-            firstName,
-            lastName,
-            Attendance: {
-                status
-            }
-        }
-    } ,
-        
-        },
     groups: {
         groupId: {
             id,
