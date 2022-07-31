@@ -49,7 +49,7 @@ store =
                 lng
             },
             images: [],
-        optionalOrderedList: []
+       
         },
     attendees: {
          eventId: {
@@ -62,7 +62,7 @@ store =
             }
         }
     } ,
-        optionalOrderedList: []
+        
         },
     groups: {
         groupId: {
@@ -85,7 +85,7 @@ store =
             }
         }
         events: {normalizedEventData},
-        optionalOrderedList: []
+        
         }
 }
 
